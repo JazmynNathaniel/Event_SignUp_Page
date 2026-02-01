@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glow & Grow Wellness Night | Event Sign-Up</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="#" aria-label="Glow & Grow Wellness Night home">
+        <img src="images/girls-night.png" alt="Glow & Grow event logo" class="brand-logo">
+        <span class="brand-text">Glow &amp; Grow Wellness Night</span>
+      </a>
+      <p class="tagline">A feel-good evening of connection, learning, and self-care.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="container grid">
+      <!-- Event info -->
+      <section class="card" aria-labelledby="event-info-title">
+        <h1 id="event-info-title">Glow &amp; Grow Wellness Night</h1>
+
+        <p class="lead">
+          Join us for an uplifting community event with mini workshops, wellness vendors,
+          music, and a cozy lounge vibe. Come solo or bring a friend—leave refreshed.
+        </p>
+
+        <div class="event-meta" role="list" aria-label="Event details">
+          <div class="meta-item" role="listitem">
+            <h2 class="meta-title">Date</h2>
+            <p>Saturday, March 14, 2026</p>
+          </div>
+          <div class="meta-item" role="listitem">
+            <h2 class="meta-title">Time</h2>
+            <p>6:00 PM – 9:30 PM</p>
+          </div>
+          <div class="meta-item" role="listitem">
+            <h2 class="meta-title">Location</h2>
+            <p>Brooklyn Community Loft, 123 Example Ave, Brooklyn, NY</p>
+          </div>
+        </div>
+
+        <figure class="event-figure">
+          <img src="images/loft-space.jpg" alt="A warmly lit event space with people networking and wellness vendors" class="event-image">
+          <figcaption>Expect cozy vibes, practical wellness tips, and great community energy.</figcaption>
+        </figure>
+
+        <section aria-labelledby="highlights-title" class="highlights">
+          <h3 id="highlights-title">Event Highlights</h3>
+          <ul>
+            <li>Mini sessions: stress relief, movement, and mindset</li>
+            <li>Wellness vendor lounge + free samples</li>
+            <li>Photo corner + playlist-ready vibes</li>
+            <li>Raffle prizes &amp; community giveaways</li>
+          </ul>
+        </section>
+      </section>
+
+      <!-- Sign-up form -->
+      <section class="card" aria-labelledby="signup-title">
+        <h2 id="signup-title">Sign Up</h2>
+        <p class="subtext">Fill out the form below to reserve your spot.</p>
+
+        <form class="signup-form" action="#" method="post" novalidate>
+          <!-- Name row -->
+          <div class="form-row">
+            <div class="form-field">
+              <label for="firstName">First Name <span aria-hidden="true" class="required">*</span></label>
+              <input
+                type="text"
+                id="firstName"
+                name="firstName"
+                placeholder="Jaz"
+                required
+                minlength="2"
+                autocomplete="given-name"
+              >
+              <small class="hint">Required. Minimum 2 characters.</small>
+            </div>
+
+            <div class="form-field">
+              <label for="lastName">Last Name <span aria-hidden="true" class="required">*</span></label>
+              <input
+                type="text"
+                id="lastName"
+                name="lastName"
+                placeholder="Nathaniel"
+                required
+                minlength="2"
+                autocomplete="family-name"
+              >
+              <small class="hint">Required. Minimum 2 characters.</small>
+            </div>
+          </div>
+
+          <!-- Contact row -->
+          <div class="form-row">
+            <div class="form-field">
+              <label for="email">Email Address <span aria-hidden="true" class="required">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="jaz@example.com"
+                required
+                autocomplete="email"
+              >
+              <small class="hint">We’ll send your confirmation here.</small>
+            </div>
+
+            <div class="form-field">
+              <label for="phone">Phone Number <span class="optional">(optional)</span></label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="(555) 555-5555"
+                autocomplete="tel"
+              >
+              <small class="hint">Optional. For day-of updates only.</small>
+            </div>
+          </div>
+
+          <!-- DOB + referral -->
+          <div class="form-row">
+            <div class="form-field">
+              <label for="dob">Date of Birth</label>
+              <input
+                type="date"
+                id="dob"
+                name="dob"
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="referral">How did you hear about this event?</label>
+              <select id="referral" name="referral">
+                <option value="">Select one…</option>
+                <option value="friend">Friend/Family</option>
+                <option value="social">Social Media</option>
+                <option value="school">School/Community</option>
+                <option value="flyer">Flyer/Poster</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Ticket type (radio buttons) -->
+          <fieldset class="fieldset">
+            <legend>Ticket Type</legend>
+
+            <div class="choice-list" role="radiogroup" aria-label="Ticket type">
+              <label class="choice">
+                <input type="radio" name="ticketType" value="general" checked>
+                <span>General</span>
+              </label>
+
+              <label class="choice">
+                <input type="radio" name="ticketType" value="vip">
+                <span>VIP</span>
+              </label>
+
+              <label class="choice">
+                <input type="radio" name="ticketType" value="student">
+                <span>Student</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Newsletter checkbox -->
+          <div class="form-field checkbox-field">
+            <label class="choice">
+              <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+              <span>Subscribe me to the newsletter</span>
+            </label>
+            <small class="hint">Optional. You can unsubscribe anytime.</small>
+          </div>
+
+          <!-- Comments -->
+          <div class="form-field">
+            <label for="comments">Special requests or comments</label>
+            <textarea
+              id="comments"
+              name="comments"
+              rows="4"
+              placeholder="Accessibility needs, dietary notes, or anything you'd like us to know…"
+            ></textarea>
+          </div>
+
+          <!-- Buttons -->
+          <div class="button-row">
+            <button type="submit" class="btn btn-primary">Register for Event</button>
+            <button type="reset" class="btn btn-secondary">Clear Form</button>
+          </div>
+
+          <!-- Thank-you / confirmation (hidden initially) -->
+          <section class="confirmation hidden" aria-live="polite">
+            <h3>Thanks for registering!</h3>
+            <p>Check your email for confirmation details.</p>
+          </section>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <h3>Contact</h3>
+      <p>Email: hello@glowandgrow.example</p>
+      <p>Phone: (555) 555-1234</p>
+
+      <!-- Optional: embed a map (counts as content, not an input type) -->
+      <div class="map-wrap" aria-label="Map showing event location">
+        <iframe
+          title="Map to Brooklyn Community Loft"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-74.010%2C40.700%2C-73.950%2C40.740&layer=mapnik"
+          loading="lazy"
+        ></iframe>
+      </div>
+
+      <p class="copyright">© 2026 Glow &amp; Grow Wellness Night</p>
+    </div>
+  </footer>
+</body>
+</html>
