@@ -223,7 +223,7 @@ textarea:focus {
 
 .choice-list {
   display: grid;
-  gap: 10px;
+  gap: 8px;
   margin-top: 10px;
 }
 
